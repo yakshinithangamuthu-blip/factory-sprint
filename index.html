@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factory Sprint</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="game-header">
+        <h1>🏭 FACTORY SPRINT</h1>
+        <p>Run, jump and survive the factory!</p>
+    </header>
+
+    <main class="game-container">
+
+        <section class="game-info">
+            <div>Level: <span id="level">1</span></div>
+            <div>Score: <span id="score">0</span></div>
+            <div>Time: <span id="timer">60</span>s</div>
+        </section>
+
+        <div class="game-screen">
+            <canvas id="gameCanvas" width="900" height="450"></canvas>
+
+            <div id="message" class="message">
+                <h2>Factory Sprint</h2>
+                <p>Escape the dangerous factory!</p>
+                <button id="startButton">Start Game</button>
+            </div>
+        </div>
+
+        <section class="game-controls">
+            <p>⬅️ Move Left &nbsp; ➡️ Move Right</p>
+            <p>⬆️ Jump</p>
+            <button id="restartButton">Restart Game</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Complete all 5 levels and become the Factory Champion!</p>
+    </footer>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
